@@ -1,0 +1,101 @@
+/* Genel Ayarlar */
+body {
+    background-color: #333333; /* Çizimindeki koyu gri */
+    color: white;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Üst Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+/* Hamburger Menü İkonu */
+.menu-icon {
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.bar {
+    width: 35px;
+    height: 4px;
+    background-color: #ccc;
+    margin: 6px 0;
+    border-radius: 2px;
+}
+
+/* Sağ Üst İkonlar */
+.user-controls {
+    display: flex;
+    gap: 30px;
+}
+
+.control-item {
+    text-align: center;
+    font-size: 12px;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #b0b0b0;
+    border-radius: 50%;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+/* Yan Menü (Açılır Panel) */
+.sidebar {
+    position: fixed;
+    left: -300px; /* Başlangıçta gizli */
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background-color: #888888; /* MENU_2.png'deki açık gri */
+    transition: 0.3s;
+    z-index: 1000;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.version-info p { font-size: 24px; margin-bottom: 0; }
+.version-info h1 { font-size: 60px; margin-top: 0; }
+
+/* Mail Kutusu Alanı */
+.content {
+    padding: 20px 50px;
+}
+
+.mail-label {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.mail-box {
+    border: 2px solid #888;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3d3d3d;
+    border-radius: 4px;
+}
+
+.mail-box p {
+    font-size: 36px;
+    color: #efefef;
+}

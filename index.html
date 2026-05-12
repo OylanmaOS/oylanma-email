@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mail Arayüzü v1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst Bar ve İkonlar -->
+    <header class="top-bar">
+        <div class="menu-icon" onclick="toggleMenu()">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        
+        <div class="user-controls">
+            <div class="control-item">
+                <div class="icon-circle profile">👤</div>
+                <span>You</span>
+            </div>
+            <div class="control-item">
+                <div class="icon-circle settings">⚙️</div>
+                <span>Settings</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Yan Menü (MENU_2.png referans alındı) -->
+    <nav id="sideMenu" class="sidebar">
+        <div class="version-info">
+            <p>Version</p>
+            <h1>1.0</h1>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik (Site.png referans alındı) -->
+    <main class="content">
+        <h2 class="mail-label">Mail's <span class="arrow">↘</span></h2>
+        <div class="mail-box">
+            <p>Nothing Mail...</p>
+        </div>
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('sideMenu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
